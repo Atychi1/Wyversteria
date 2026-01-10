@@ -1,0 +1,7 @@
+'Kid mastered her [[Magic Lines|magic line]] before she knew what magic was. The fact that she could take on even *one* CMAd worker is a feat in of in itself. I'm sure they'd be over the moon to have her...but I need her. And I'm not letting the both of 'em go before I get what I want.'
+
+Heir to Creation, and [[Kazuki]]'s romantic partner, Ayu was once a 19 year old university student studying graphic design and working as a part-time freelancer before she was summoned to Wyversteria. Her most defining features are hazelnut-coloured eyes and straight black hair - her personality is gentle but can turn stern extremely quickly. 
+
+Her father had died while she was relatively young - this lead to a perfectly happy family slowly being broken apart as her mother used her dead father's inheritance and insurance to cope with the loss, slowly descending into overreliance on alcohol and becoming more abusive, beginning to even blame Ayu for his death. This, going into university, has given her intense trust issues and lead her to be generally distrustful - even if she remained outgoing and cheerful on the outside.
+
+Ayu, just like the Weaver in the [[The Warrior and The Weaver]], is extremely creative and full of imagination - however, her tendency to create has made her slowly build walls around herself as she wasn't trusting of many people - the only person she let 'destroy' those walls being Kazuki. She spent most of her time reclused in their room if she's wasn't with Kazuki or at university, in which she had 'friends', but she never trusted them.

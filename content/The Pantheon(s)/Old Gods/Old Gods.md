@@ -1,0 +1,1 @@
+Old Gods reference either immensely old gods spanning over multiple universe rebirths, or gods that have perished. This is by no means an exhaustive list, since there are too many 'old' deities to count.

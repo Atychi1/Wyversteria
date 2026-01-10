@@ -1,0 +1,1 @@
+This entry is only meant to link to [[Modern Wyversteria/Spirits/Spirits|Spirits]]. If you have been redirected here, please click on the link to go to the full entry.

@@ -1,0 +1,4 @@
+Modern Gods refer to deities currently alive or new to godhood - since the larger the universe grows, the more gods are needed to preside over a variety of different things. This is not an exhaustive list by all means, as it only goes over some of the most major deities.
+
+Peilina, the Goddess of Magic, is the most powerful presider over magic within the modern Pantheon. Really second to only Eliphakeme, she has worked closely with Perise and Parin to develop magic and the magical systems. It's said that it's only her that truly knows how the Lyst particle works. She also had a large part in making [[Hakaimetsu]] and [[Meihira]], as well as being mistaken for Prometheus for being the first to bring fire to the realms (it's still technically true, but Prometheus brought the idea, while Peilina made it work).
+

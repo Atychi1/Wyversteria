@@ -1,0 +1,1 @@
+Magical Catalysts are any material, physical or otherwise, that speeds up the creation and processing of spells. Examples of Catalysts include [[Soul]] through the [[Spirit Wyverns]], many rare gemstones found in Wyversterian earth, and even artificially made ones through [[The Castle Mage's Administration|CMAd]], used to speed up various research and spell-casting purposes.

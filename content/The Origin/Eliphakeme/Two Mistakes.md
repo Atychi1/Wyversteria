@@ -1,0 +1,6 @@
+The Two Mistakes are what caused the downfall of Perise and Parin in their original confrontation with the [[Fallen]] and their leader. Not only are they historically important to the existence of the Fallen, they are also a symbol how not even gods can be completely omnipotent or omniscient, and has since been the catalyst for mortal-ethereal relationships or deals. The story goes that when attempting to rid the Fallen completely, both Perise and Parin failed their mission and were sent back to their home of [[Eliphakeme]] to recover while the universe was destroyed a second time, and they themselves cite two mistakes that lead to their downfall.
+
+These are:
+- Since the Fallen is still a denomination of Destruction, attempting to rid them with the same power is useless. This was an oversight with Parin, as using raw Destruction on the Fallen leader, Izuki, caused the universe to fold in on itself, generating the same complete destruction of the universe the Fallen wanted originally.
+- The Fallen cannot feel mercy or compassion. This was an oversight by Perise, who at first attempted negotiations and deals with them that fell out as soon as they began. The sheer hatred they hold and symbolize negates any form of positive emotion, although they can replicate it to a point where even Perise was fooled.
+

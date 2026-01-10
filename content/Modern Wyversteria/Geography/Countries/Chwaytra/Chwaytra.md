@@ -1,0 +1,9 @@
+
+![](https://i.imgur.com/UB6CB9b.png)
+
+
+The bandit capital of the world and beyond, Chwaytra is an autocratic state 'ruled' by 'Overlord Bose' Kin'glida. 'Ruled' is said very loosely, as Kin'glida has not issued or passed any new laws or regulations, has not made any infrastructure whatsoever, and virtually has little to no hand in the country except for the military - which he controls completely to do whatever he wants. Chwaytrans are given an above average pay for enlisting in the army as anything, although most usually enlist as infantry to have the most chance of being paid to do virtually nothing. In this case, the Chwaytran military is both the largest and weakest in the entirety of Wyversteria, mostly to scare off potential threats.
+
+Chwaytra has a reputation for producing either no-good outlaws and beggars or some of the most extraordinary fighters - many legends and stories have been circulating around about a legendary mercenary and her partner that lived far up in the mountains, or the [[Centurions|Centurion]] spirit that grew up in Chwaytran slums who was picked up by the headmaster of a prestigious magical school. Although the former is the most common, you do see many adventurers taking on commissions for slaying powerful monsters, and being quite powerful themselves. However, most are, in the same vein, adverse to being enlisted in the military - and the military themselves are too scared or just not bothered to take them on.
+
+One of the landmarks on Chwaytran land is the active volcano known as the 'Chwaytran Phoenix', after a legend that told a story of a mighty phoenix that descended upon a large volcano and settled within it to continue the perpetual life cycle the mythical creature does. It also is said that many of the adventurers are blessed by the phoenix's power, and is why they are so powerful. In fact, the flag of Chwaytra has a phoenix emblem in the middle, and stems from this very legend.

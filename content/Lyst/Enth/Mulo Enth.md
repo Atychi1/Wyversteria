@@ -1,0 +1,4 @@
+Known nowadays as 'the father of modern magic' and the creator of [[The Enth System]], Mulo is one of the most influential people currently alive. The Enth system is rather new, but it has made a lasting impact on the 2500 years it's been in use.
+
+Mulo is an android-human hybrid using the human affinity for magic alongside the natural high calculation power of an android. Since Lyst is a highly unpredictable element to work with, using the human control he had alongside a controlled environment made specifically for his needs, he was able to contain, experiment and develop Lyst further than anyone else has. With a team of researchers, his one goal was to make magic completely accessible by anyone and to abolish the notion that magic was used for high-ranking people in society - and that it was a tool that could be used by any intelligent creature.
+

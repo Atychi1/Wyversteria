@@ -1,0 +1,3 @@
+One of the two primordial forces - forces that have been around before the dawn of time - the Zenith of Creation is a whimsical force of pure [[Creation Magic|Creation]], which indiscriminately made an infinite amount of things indefinitely until it ended up making the universe in tandem with the [[Zenith of Destruction]]. 
+
+At present, this Zenith is split into three beings - [[Meihira]], [[Perise - Goddess of Creation|Perise, the Goddess of Creation]], and [[Ayu]].

@@ -1,0 +1,8 @@
+
+![](https://i.imgur.com/KrEUqOd.png)
+
+Sangkha is a neutral, constitutional monarchy governed by King Dhahumva, a basilisk-human hybrid. Alongside his father, Arcaza, he abolished demihuman hybrid slavery and abuse, as well as converting the once barren land of Sangkha into a bustling hub of trade, second only to [[Atorbea]]. Sangkha is widely regarded as a safe haven for escaped slaves, especially demihumans - the city will shelter them and take them in as refugees, alongside helping them against their previous owners. In conjunction with Atorbea in an agreement called the Spire Constitution in 8756, Atorbea also does the same for any refugee slave. 
+
+The capital of Sangkha is Santhon, and is also where the largest trading guilds and societies have their headquarters in. Although the country is mostly peaceful, it has one of the most prolific militaries, having multiple [[Modern Wyversteria/Spirits/Spirits]] in their arsenal courtesy of the Spire Constitution and Atorbea, alongside specializing in honing the skills of demihuman soldiers to give them the edge in combat. Since the military is dormant, many soldiers are also hired out as mercenaries, and get paid a fair sum.
+
+They are also the 'spice traders' of Wyversteria and beyond, with the barren land and temperature presenting unique oppurtunities for different plants to grow and to cultivate new types of plants. They have a variety of herbs and spices you cannot find anywhere elae, not just in Wyversteria but beyond - and the innate magic of demihumans and magical species residing within Sangkha only serves to propogate this further.

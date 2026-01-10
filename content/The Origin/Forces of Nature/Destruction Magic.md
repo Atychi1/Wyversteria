@@ -1,0 +1,10 @@
+Destruction and [[Creation Magic|Creation]] have always worked in harmony with each other. It is through these raw lines of magic can the rest of magic form - and the basis of understanding the interaction of creature and [[The Wyversterian Book of Magic|Lyst]] through magic can be formed.
+
+The energy of Destruction is pure and unadulterated. It does not take the form that people usually see, for example, rage and violence all exist because of the power of Destruction - but are corrupted, impure versions of the true power. It does not have bias, it doesn't discriminate unlike most other forms - it rips through anything it comes into contact with, destroying not just the literal but the metaphorical too. Even if one person began to try to seek the power out, they wouldn't get any close, and it is more than likely that the very essence of that person could get destroyed.
+
+Like Creation, the [[Zenith of Destruction|Destruction Zenith]] is split into three pieces - [[Parin - God of Destruction|Parin]], the God of Destruction, [[Kazuki]], his successor, and the weapon - [[Hakaimetsu]]. Although, like Creation, the fracturing of the Zenith t is necessary to stop people from hunting its power down and virtually vaporising instantly, Destruction also has another curse. If all three parts are properly combined into their parts, the entire universe will end. This is how the Fallen have destroyed the universe twice now - not by getting the Zenith, but by replicating it and forming the same power out of their corrupted form of Destruction. Although it is extraordinarily hard, and requires eons of work, it is the ultimate goal of the Fallen.
+
+The powers of Destruction include:
+- Destruction of anything, no matter how physically or metaphorically indestructable they are
+- The removal of metaphorical concepts, such as natural laws and rules, emotion, and 'society' as a whole
+- Maintaining balance with Creation in magic by removing oversteps in calculations

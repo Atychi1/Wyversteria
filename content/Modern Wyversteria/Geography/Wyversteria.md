@@ -1,0 +1,3 @@
+'Wyversteria' is mostly comprised of solely one single landmass within a planet *called* Wyversteria. It houses the four main continents - [[Atorbea]], [[Chwaytra]], [[Sangkha]], and [[Sertstapesea]]. 'Modern' Wyversteria is usually referred to as 12000 years after the [[First War]], and is around the year 2020 on Earth for scale. It spans roughly 17,000 kilometers in width, and has a landmass of roughly 110 million square kilometers.
+
+The planet of 'Wyversteria' is one and the same with the single landmass, both sharing the same name. Although it is a little confusing, it is easier to think of them as one and the same. The planet itself is around 62% water and is slightly smaller than earth, the volume being 256 billion cubic miles. 

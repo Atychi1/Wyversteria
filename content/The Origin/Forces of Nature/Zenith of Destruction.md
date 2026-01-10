@@ -1,0 +1,3 @@
+One of the two primordial forces - forces that have been around before the dawn of time - the Zenith of Destruction is a logical, calculating force made of pure, raw [[Destruction Magic|Destruction]]. Although at first glance, it looks as if it operates randomly and at a whim, it's actually pruning and destroying whatever the [[Zenith of Creation]], a harmonious relationship that eventually lead to the creation of the universe.
+
+This Zenith currently is split into 3 different entities - [[Hakaimetsu]], [[Parin - God of Destruction|Parin, the God of Destruction]], and [[Kazuki]].

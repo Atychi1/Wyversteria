@@ -1,0 +1,6 @@
+Spirits are the second strongest general being next to the gods themselves - they could also be called children of the gods, since they are beings made of the power of the god they take after. They can range from minor spirits, born of relatively unknown gods to the most powerful form - the [[Centurions]] - which were mostly wiped out in the [[Old World - Rezuia|Rezuian]] massacre.
+
+All Spirits can use two things - some form of divine magic, and a special trait given to then by the god that lent them their power. For example, someone made by a minor deity of weather may be able to control the weather in a very localized area, while one made by a major deity of weather would be able to control the weather of at least an entire continent. Of course, it also depends how powerful the deity itself is, and how much power they put into the Spirit while making it.
+
+Spirits also have the innate ability to shapeshift; although given form and shape by their creator first, they usually can transform parts of their bodies at will, or if they're powerful their entire body. Their original form is usually the one they're most comfortable with, however some will use a disguise as their 'comfort form'. Their original form also has usually shiny, translucent skin that shows that they do not have organs - they are entirely made of [[Lyst]].
+

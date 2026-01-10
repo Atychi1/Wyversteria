@@ -1,0 +1,3 @@
+Just like being 'within', Dyne is quite a hands-off deity. Although leading many of the deities in the realm of 'space', he mostly weaves within the folds of the universe and the fabric of reality, stitching up holes and making sure everything is working as intended. Look closer, and you'll find he's mostly just a bug tester for the entire universe, just with a very intimate knowledge of how things work.
+
+Dyne is known to be a little bit of a perfectionist. He rivals all those who dare to attempt to tear apart his work, especially the [[Fallen]] - however, even though he knows they exist, they are not 'within'. With time, he says, he will understand how they work and they will come under his domain, but he has evidently not done that yet.

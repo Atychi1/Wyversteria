@@ -1,0 +1,13 @@
+'Spirits have the god's power. They are not children - more like homunculi they make from their own flesh and blood.
+This means, even though much weaker, Spirits are deities.
+And, by that mean, if a Spirit becomes strong enough, they can make their own Spirits.
+I'm not as smart as Catlya. I'm not as good with being social as Zei'nah. But I have a sword, and a will forged in divine fire.
+Come, Hachiman of the Eight Flags. Follow me into the heat of war, and lead me to victory.'
+
+Shifuyo is widely regarded as one of the strongest [[Modern Wyversteria/Spirits/Spirits]] even within [[Wyversteria]]. Relentless training of her mind, soul and body even with the power of multiple deities coursing through her veins has given her power far beyond what most [[Centurions]] are complacent with. One of her [[Unique Magic|unique magics]] is *Divine Transference*, allowing her to borrow part of a deity's pure magic without their consciousness.
+
+The fall of [[Old World - Rezuia|Rezuia]] was the biggest turning point in her life - the first encounter that she couldn't overcome, even with her overwhelming strength. This has given her immense trauma like many other surviving Spirits, however for a Centurion with such an immense sense of justice and servitude, she couldn't handle the fact she failed to protect everything she cared about. She suffers from survivor's guilt due to this incident, and is prone to sudden angry or sad outbursts when things related to her memories or the fall of Rezuia is brought up.
+
+Before Rezuia, she was brought up on a planet called [[Huanglin|Hanglin]], before being discovered just before [[The Draconic Settlement]] started and attacked the planet a few decades later. Her sword, enchanted with the *Enchantment of the Great*, was forged in Hanglin for her as she was proven an exceptional warrior in the ranks of the military - this allows her to channel her unique magic further when needed, allowing her to possess the powers of a deity fully if only for a few minutes.
+
+Her preferred appearance is very reminiscent of a Hanglin warrior, quite telling that she still holds her early days and training dear to her heart - with bulky, red-steel armour covering her entire body aside from her head, which she lets loose with a flowing, brunette ponytail. Vision is of utmost importance to her fighting style, and obstructing it with a helmet for just a touch more protection is - to her - unwise.

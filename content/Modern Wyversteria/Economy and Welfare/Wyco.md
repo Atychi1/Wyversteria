@@ -1,0 +1,3 @@
+Wyco is the universally accepted currency in [[Wyversteria|Wyversteria]]. Although transactions are mostly handled digitally through the use of certain technologies, some physical currency remains; a Wyco coin is a black, thick metal coin with an intricate carving of an eight-point [[The Wyversterian Book of Magic|Enth One]], and a gold rim, quite small as it takes up an only an eighth of an average human hand. These coins are not commonly used, but are usually still accepted by most merchants and retailers as the coin itself has material worth.
+
+One Wyco is usually around 2.65 United States (Earth) dollar.

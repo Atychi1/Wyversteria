@@ -1,0 +1,1 @@
+Modern Gods refer to deities currently alive or new to godhood - since the larger the universe grows, the more gods are needed to preside over a variety of different things. This is not an exhaustive list by all means, as it only goes over some of the most major deities.

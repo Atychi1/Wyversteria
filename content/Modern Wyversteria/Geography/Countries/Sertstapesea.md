@@ -1,0 +1,7 @@
+
+![](https://i.imgur.com/cnjn3TG.png)
+
+
+Sertstapesea is a relatively small country on the outskirts of [[Chwaytra]] - however, that is merely in terms of its landmass. It does not control a lot of land, but controls most of the sea around it - this is because Sertstapesea is home to many seafaring intelligent creatures who have built their home there. However, despite its vicinity to [[Atorbea]] and Chwaytra, its a relatively closed off country, and has denied countless offers of help from both Atorbea and [[Sangkha]]. On the other hand, it still maintains business relations and has many popular beaches and ocean attractions. Many of the merpeople and seafaring creatures oppose intelligent land-dwelling creatures on their land, but just as many welcome them and use them as a good opportunity for business. This spans most of their political state - arguments between the for and against happen regularly, and the current overseer of the country is an opposer.
+
+Their capital is a giant, underwater fortress known as Marine's Keep - not only does it serve as the merperson capital, but it also serves as a last resort if anything were to happen to the surrounding cities. It lays deep underwater and is very distinguishable by its size and vibrant lights, but you can tell it is also heavily guarded with a Sertstapesean magical barrier that works especially well underwater.

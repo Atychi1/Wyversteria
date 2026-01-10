@@ -1,0 +1,5 @@
+Hazumisato Island is home to a race known as the Vulpes, or 'fox spirits' - not to be confused with the [[Modern Wyversteria/Spirits/Spirits]]. It is a floating island, hovering ~1500 feet above the north-west side of [[Atorbea]]. It spans 225000 square kilometres, and has a population of around 12 million Vulpes. The island floats using the [[Unique Magic|unique]] magic of the [[Kukisame]] granted from their ancestors, and cannot be brought down unless the island itself is destroyed - the leaders of the island keep it from being destroyed. 
+
+Hazumisato is under Atorbea's rule, however most of the ruling Spirits in Atorbea agree that their culture should be left alone, and let Hazumisato have their own rules, culture, and cities. The only real rule that Atorbea has imposed on them was that the island must be moving around the north-west side slowly, in order to keep them safe and be able to trade with various towns and cities around Atorbea.
+
+The fox spirits are quite a powerful race, known for powerful fire magic and blessing from a goddess - the [[Tsueida, Goddess of the Gate|Goddess of the Gate, Tsueida]], passed through ancestor after ancestor. 

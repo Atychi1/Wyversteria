@@ -1,0 +1,9 @@
+'You shunned me. You made me nothing. You separated me from my *real* family, my sisters. You are sick.
+I hope you understand, now, why I'm here. You underestimated me before, and with the might of the [[dragons]], I will show you how grave a mistake that was.
+Goodbye, Grandfather. I hope your soul burns eternally in limbo.'
+
+Bingyu is an important player in Wyversteria, bringing about the fall of [[Hazumisato Island]], and tutored in the ways of ice and divine ice magic by Melezzeth, the dragon Elder of Ice for around 6000 years. Kicked out of Hazumisato for being an ice-attuned fox spirit instead of the usual fire, she was originally found by Melezzeth as a juvenile fox spirit - after he left to go on an unknown mission to the [[Spirit Wyverns]]' domain, she was put under the care of the Wyversteria Castle and its [[Modern Wyversteria/Spirits/Spirits]], gaining a somewhat high position in [[The Castle Mage's Administration|CMAd]]. When Melezzeth descended on Arylia, wounded and broken, she and [[Ayu]] set out to regain his strength and fend off the attacker, one of the four [[Fallen]] Echelons, [[Myrai]] 'The Phoenix'.
+
+Her most defining features are her silky, white hair, ears and tails - all of which are tipped with an ice-blue colour. She has extreme affinity for ice magic, which lead to her being picked up by Melezzeth after she was kicked out of Hazumisato at first. She uses the highest tier of ice magic - divine, at its purest form - putting her just below even raw Creation and Destruction magic.
+
+She is the youngest of 7 sisters who were the only people who treated her somewhat humanely. As she came back to Hazumisato, they were the only people who recognized her underneath the hood, and the only people who she spared.
